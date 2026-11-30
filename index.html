@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historia natural de la enfermedad · UIP</title>
+<style>
+:root{--navy:#0b1f3a;--blue:#1d5fa8;--ink:#1c2733;--mut:#5b6773;--bg:#f6f8fb;--line:#d9e0ea;--pre:#dff0e6;--pat:#fbe3e3}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+a{color:var(--blue)}
+nav{position:sticky;top:0;z-index:20;background:var(--navy);display:flex;gap:4px;padding:6px 12px;overflow-x:auto}
+nav a{color:#dbe6f5;text-decoration:none;padding:8px 14px;border-radius:6px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#1c3961;outline:none}
+header{background:var(--navy);color:#fff;padding:56px 20px 64px}
+.w{max-width:1000px;margin:0 auto}
+header img{background:#fff;border-radius:8px;padding:8px 14px;height:64px;margin-bottom:28px}
+header p{margin:.1em 0;color:#c9d8ee}
+header h1{font-size:clamp(2rem,6vw,3.6rem);margin:.5em 0 .2em}
+.ints{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 22px;color:#fff;font-size:16px}
+.ints span b{color:#8fb8ea;font-weight:600}
+section{padding:56px 20px}
+section h2{font-size:2rem}
+.pend{color:#9a5b00;background:#fff3d6;border-radius:6px;padding:2px 8px;font-size:14px}
+.model{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:20px;text-align:center}
+.model img{max-width:100%;height:auto;border-radius:6px}
+.zoom{cursor:zoom-in}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.card:hover,.card:focus-visible{border-color:var(--blue);outline:2px solid var(--blue)}
+.card h3{font-size:1.2rem;margin-bottom:.3em}.card p{margin:0;color:var(--mut);font-size:15px}
+.card small{color:var(--blue);font-weight:600}
+#det{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px}
+#det h3{font-size:1.5rem;margin-top:1.6em;border-bottom:2px solid var(--line);padding-bottom:6px}
+#det h2{margin-bottom:.1em}.who{color:var(--mut);margin:0 0 1em}
+.docs{display:grid;gap:12px}
+.doc{border:1px solid var(--line);border-radius:8px;padding:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.doc b{flex:1 1 280px}.doc span{color:var(--mut);font-size:14px;display:block;font-weight:400}
+.btn{font:inherit;font-size:15px;padding:8px 16px;border-radius:6px;border:1px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:#fff;color:var(--blue)}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
+.fly{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.fly img,.hn img{width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.hn{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.tx p{margin:.2em 0 1em;max-width:70ch}.tx h4{margin:1em 0 .1em;font-size:1.05rem}
+.ref{padding-left:2em;text-indent:-2em;margin:0 0 .8em;word-break:break-word}
+#dlg{position:fixed;inset:0;background:rgba(5,12,25,.88);z-index:50;display:none;flex-direction:column;padding:12px}
+#dlg.on{display:flex}#dlg .bar{display:flex;gap:10px;justify-content:flex-end;padding-bottom:10px}
+#dlg iframe{flex:1;border:0;background:#fff;border-radius:6px;width:100%}
+#dlg img{max-width:100%;max-height:calc(100% - 52px);margin:auto;object-fit:contain}
+footer{background:var(--navy);color:#c9d8ee;padding:28px 20px;font-size:15px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a href="#inicio">Inicio</a><a href="#objetivo">Objetivo</a><a href="#historia">¿Qué es?</a><a href="#enfermedades">Enfermedades</a><a href="#referencias">Referencias</a></nav>
+<header id="inicio"><div class="w">
+<img src="img/logo.png" alt="Universidad Interamericana de Panamá">
+<p>Facultad de Ciencias de la Salud · Escuela de Enfermería</p>
+<p>Licenciatura en Enfermería, segundo año</p>
+<h1>Historia natural de la enfermedad</h1>
+<p>Biblioteca digital: documentos, videos e infografías</p>
+<p>Asignatura: <span class="pend">por completar</span> &nbsp; Docente: <span class="pend">por completar</span></p>
+<div class="ints"><span><b>Noemi González</b> Rubéola</span><span><b>Esther González</b> Poliomielitis</span><span><b>Keylyn Thorne</b> Herpes genital</span><span><b>Jenifer Ballesteros</b> Salmonelosis</span><span><b>Milagros Monte</b> Síndrome febril agudo neurológico</span></div>
+</div></header>
+<section><div class="w"><h2>Bienvenidos</h2>
+<p>En esta página podrás conocer cómo se desarrollan las enfermedades desde antes de su aparición hasta sus posibles consecuencias. A través de imágenes, videos, infografías y documentos aprenderás sobre los factores de riesgo, las formas de transmisión y las medidas de prevención.</p></div></section>
+<section id="objetivo" style="background:#fff"><div class="w"><h2>Objetivo</h2>
+<p>Explicar cómo se originan y evolucionan las enfermedades estudiadas, desde las condiciones que favorecen su aparición hasta sus posibles desenlaces. También mostrar en qué momentos se puede intervenir para prevenirlas, detectarlas a tiempo o reducir sus complicaciones.</p></div></section>
+<section id="historia"><div class="w"><h2>¿Qué es la historia natural de la enfermedad?</h2>
+<p>Es el proceso de evolución de una enfermedad desde su origen hasta su desenlace, sin la intervención de un tratamiento. Según el modelo de Leavell y Clark, se divide en el período prepatogénico y el patogénico, y permite identificar cuándo aplicar medidas preventivas.</p>
+<div class="model"><img class="zoom" src="img/modelo.jpg" alt="Períodos prepatogénico y patogénico, y niveles de prevención"></div></div></section>
+<section id="enfermedades" style="background:#fff"><div class="w"><h2>Enfermedades</h2>
+<p>Elige una para ver su historia natural, documentos, videos y flyers.</p>
+<div class="grid" id="grid"></div><div id="det" hidden></div></div></section>
+<section id="referencias"><div class="w"><h2>Referencias</h2><div id="refs"></div></div></section>
+<footer><div class="w">Universidad Interamericana de Panamá · Facultad de Ciencias de la Salud · Escuela de Enfermería</div></footer>
+<div id="dlg" role="dialog" aria-modal="true"><div class="bar"><a class="btn o" id="dl" download>Descargar PDF</a><button class="btn" id="x">Cerrar</button></div><div id="body" style="flex:1;display:flex;flex-direction:column;min-height:0"></div></div>
+<script>
+const D=[{"id":"tuberculosis","n":"Tuberculosis","who":"Por asignar","desc":"Enfermedad infecciosa causada por Mycobacterium tuberculosis que afecta principalmente los pulmones.","hn":[],"docs":[{"t":"Manual operativo de la OMS sobre tuberculosis","a":"Organización Mundial de la Salud","y":"s. f.","u":"https://iris.who.int/server/api/core/bitstreams/9260fff0-c7ec-4a7f-982e-435b3301f7a2/content","f":"pdf/tuberculosis-0.pdf"}],"vids":["DkiU75C6Ay8","K7lwGSDYRu0"],"fly":["img/tuberculosis-fly0.jpg","img/tuberculosis-fly1.jpg"],"txt":[]},{"id":"tosferina","n":"Tosferina","who":"Por asignar","desc":"Infección respiratoria muy contagiosa causada por Bordetella pertussis, prevenible con vacunación.","hn":[],"docs":[{"t":"Tos ferina","a":"Organización Mundial de la Salud","y":"s. f.","u":"https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/pertussis","f":"pdf/tosferina-0.pdf"}],"vids":["r8EDY2bQoTc","l_3vi0kgXOg"],"fly":["img/tosferina-fly0.jpg","img/tosferina-fly1.jpg"],"txt":[]},{"id":"sifilis","n":"Sífilis","who":"Por asignar","desc":"Infección bacteriana prevenible y curable causada por Treponema pallidum.","hn":["img/sifilis-hn0.jpg","img/sifilis-hn1.jpg"],"docs":[{"t":"Sífilis: ficha descriptiva","a":"Organización Mundial de la Salud","y":"2025","u":"https://www.who.int/es/news-room/fact-sheets/detail/syphilis","f":"pdf/sifilis-0.pdf"},{"t":"Introduction. WHO guidelines for the treatment of Treponema pallidum (syphilis)","a":"Organización Mundial de la Salud","y":"2016","u":"https://www.ncbi.nlm.nih.gov/books/NBK384906/","f":"pdf/sifilis-1.pdf"},{"t":"Eliminación mundial de la sífilis congénita: fundamentos y estrategia","a":"Organización Mundial de la Salud","y":"s. f.","u":"https://iris.who.int/server/api/core/bitstreams/f19e0986-f369-4e15-bdea-e24f74d94261/content","f":"pdf/sifilis-2.pdf"},{"t":"Plan estratégico nacional para la eliminación de la sífilis","a":"Ministerio de Salud de Panamá","y":"s. f.","u":"https://www.minsa.gob.pa","f":"pdf/sifilis-3.pdf"},{"t":"Informe nacional de monitoreo y evaluación 2024–2025","a":"Ministerio de Salud de Panamá","y":"2025","u":"https://www.minsa.gob.pa/sites/default/files/programas/informe_nacional_de_mye_2024-2025.pdf","f":"pdf/sifilis-4.pdf"},{"t":"Gaceta Oficial Digital: serie histórica de sífilis congénita 2000–2023","a":"Gaceta Oficial de Panamá","y":"2025","u":"https://gacetaoficial.gob.pa/storage/gacetas/2025/07/30322_A/ae/11153.pdf","f":"pdf/sifilis-5.pdf"},{"t":"Consideraciones ante un plan de eliminación de la sífilis congénita en Panamá","a":"Ministerio de Salud de Panamá","y":"s. f.","u":"https://www.minsa.gob.pa/sites/default/files/publicaciones/consideraciones_a_un_plan_de_eliminacion_de_sifilis.pdf","f":"pdf/sifilis-6.pdf"}],"vids":["BYcwXbAkwFU","YBKB6Dusubo","ViLQT4EwVVM","WVz13qC5wZI","6meEblS90F4","re7xD1rnFQk"],"fly":["img/sifilis-fly0.jpg","img/sifilis-fly1.jpg"],"txt":[["Agente y transmisión","El agente causal es Treponema pallidum, una espiroqueta. Se adquiere por contacto sexual con una lesión infecciosa y también por vía transplacentaria durante el embarazo. No se transmite por abrazos, cubiertos, baños compartidos ni contacto casual."],["Período prepatogénico","Interactúan el agente, el huésped susceptible y el ambiente. La prevención primaria busca evitar la infección con educación sexual, uso correcto del preservativo y acceso a pruebas."],["Período patogénico","Tras la incubación aparecen las etapas: primaria (chancro indoloro), secundaria (erupción, lesiones en mucosas, fiebre, ganglios), latente (sin síntomas, detectable por serología) y terciaria (daño cardiovascular, neurológico, ocular u óseo en casos sin tratar)."],["Sífilis congénita","Ocurre cuando la bacteria pasa de la persona embarazada al feto y puede causar pérdida del embarazo, parto prematuro o enfermedad en el recién nacido. El control prenatal y el tratamiento oportuno son esenciales."],["Diagnóstico y tratamiento","Se diagnostica con pruebas no treponémicas (VDRL, RPR) y treponémicas. Es curable con penicilina; el esquema depende de la etapa y del embarazo. La reinfección es posible."],["Niveles de prevención","Primaria: educación sexual y preservativo. Secundaria: pruebas, diagnóstico temprano y control prenatal. Terciaria: tratamiento, seguimiento serológico y atención de complicaciones."],["Situación epidemiológica","Según la OPS, se estimaron 4,2 millones de casos nuevos en las Américas en 2024, cerca del 90 % en América Latina y el Caribe. Esta cifra es regional y no corresponde solo a Panamá."]]},{"id":"sarampion","n":"Sarampión","who":"Por asignar","desc":"Enfermedad viral muy contagiosa, prevenible con vacunación.","hn":[],"docs":[{"t":"Sarampión: ficha descriptiva","a":"Organización Mundial de la Salud","y":"s. f.","u":"https://www.who.int/es/news-room/fact-sheets/detail/measles","f":"pdf/sarampion-0.pdf"},{"t":"Sarampión","a":"Organización Panamericana de la Salud","y":"s. f.","u":"https://www.paho.org/es/temas/sarampion","f":"pdf/sarampion-1.pdf"},{"t":"Estrategia de respuesta y llamamiento a los donantes: brotes de sarampión en la Región de las Américas","a":"Organización Panamericana de la Salud","y":"2026","u":"https://www.paho.org/es/temas/sarampion","f":"pdf/sarampion-2.pdf"},{"t":"Matriz de preparación y respuesta al sarampión (julio de 2026)","a":"Organización Panamericana de la Salud","y":"2026","u":"https://www.paho.org/es/temas/sarampion","f":"pdf/sarampion-3.pdf"}],"vids":["bHE2i7UDtVE","QVCF2xR6otI","Qmp1zUFig_U"],"fly":["img/sarampion-fly0.jpg","img/sarampion-fly1.jpg","img/sarampion-fly2.jpg","img/sarampion-fly3.jpg","img/sarampion-fly4.jpg","img/sarampion-fly5.jpg"],"txt":[]},{"id":"rubeola","n":"Rubéola","who":"Noemi González","desc":"Enfermedad viral, contagiosa y prevenible; su mayor riesgo es el síndrome de rubéola congénita.","hn":["img/rubeola-hn0.jpg"],"docs":[{"t":"Guía de práctica clínica: rubéola","a":"Instituto Mexicano del Seguro Social","y":"s. f.","u":"https://www.imss.gob.mx/sites/all/statics/guiasclinicas/138GRR.pdf","f":"pdf/rubeola-0.pdf"},{"t":"Alerta epidemiológica: rubéola (21 de junio de 2019)","a":"Organización Panamericana de la Salud","y":"2019","u":"https://www.paho.org/sites/default/files/2019-06/2019-junio-21-phe-alerta-epidemiologica-rubeola.pdf","f":"pdf/rubeola-1.pdf"},{"t":"Ficha informativa sobre la eliminación de la rubéola","a":"Organización Panamericana de la Salud","y":"s. f.","u":"https://www.paho.org/sites/default/files/rubella-elimination-factsheet-es.pdf","f":"pdf/rubeola-2.pdf"}],"vids":["epZMz5MM1Q4","7aOVAbzmRLM"],"fly":["img/rubeola-fly0.jpg","img/rubeola-fly1.jpg"],"txt":[]},{"id":"poliomielitis","n":"Poliomielitis","who":"Esther González","desc":"Enfermedad viral que puede causar parálisis, prevenible con vacunación.","hn":["img/poliomielitis-hn0.jpg"],"docs":[],"vids":[],"fly":[],"txt":[]},{"id":"herpes","n":"Herpes genital","who":"Keylyn Thorne","desc":"Infección de transmisión sexual causada por el virus del herpes simple.","hn":["img/herpes-hn0.jpg"],"docs":[],"vids":["YzHHcPP3tBE","kK9NNdZazRI"],"fly":[],"txt":[["¿Qué es?","Se transmite por contacto directo de piel con piel durante relaciones vaginales, anales u orales. Algunas personas no tienen síntomas y aun así pueden transmitir el virus. No tiene cura, pero los antivirales controlan los síntomas, reducen los brotes y disminuyen el riesgo de transmisión."],["Causas","Lo causan dos virus: el VHS-1, que suele producir herpes labial pero puede infectar los genitales por contacto oral-genital, y el VHS-2, que se transmite sobre todo por contacto sexual."]]},{"id":"salmonelosis","n":"Salmonelosis","who":"Jenifer Ballesteros","desc":"Infección intestinal bacteriana asociada al consumo de alimentos contaminados.","hn":["img/salmonelosis-hn0.jpg"],"docs":[{"t":"Salmonella (no tifoidea)","a":"Organización Mundial de la Salud","y":"s. f.","u":"https://www.who.int/es/news-room/fact-sheets/detail/salmonella-%28non-typhoidal%29","f":"pdf/salmonelosis-0.pdf"},{"t":"Manual para manipuladores de alimentos (instructor)","a":"Organización Panamericana de la Salud","y":"s. f.","u":"https://www.paho.org/es/documentos/manual-para-manipuladores-alimentos-instructor","f":"pdf/salmonelosis-1.pdf"},{"t":"Manual para manipuladores de alimentos","a":"Comunidad de Madrid","y":"s. f.","u":"https://www.madrid.org/bvirtual/BVCM007204.pdf","f":"pdf/salmonelosis-2.pdf"}],"vids":["ff5pIQqhSIs"],"fly":["img/salmonelosis-fly0.jpg"],"txt":[]},{"id":"sfan","n":"Síndrome febril agudo neurológico","who":"Milagros Monte","desc":"Categoría de vigilancia epidemiológica: fiebre de inicio súbito con signos de afectación del sistema nervioso central.","hn":["img/sfan-hn0.jpg"],"docs":[{"t":"Artículo de la Revista de Neurología","a":"Revista de Neurología","y":"s. f.","u":"https://storage.imrpress.com/journal/RN/40/2/10.33588/rn.4002.2004586/pdf/78b7f067a84736a4122b9814b3e60375.pdf","f":"pdf/sfan-0.pdf"},{"t":"Boletín Oropouche Panamá N.º 7, SE 13","a":"Ministerio de Salud de Panamá","y":"2025","u":"https://minsa.b-cdn.net/sites/default/files/publicacion-general/boletin_oropouche_panama_no_7_se_13_abr_2025_25_final.pdf","f":"pdf/sfan-1.pdf"},{"t":"Minsa intensifica vigilancia epidemiológica contra el virus de Oropouche","a":"Ministerio de Salud de Panamá","y":"s. f.","u":"https://www.minsa.gob.pa/centro-de-prensa/noticias/minsa-intensifica-vigilancia-epidemiologica-y-otras-acciones-para","f":"pdf/sfan-2.pdf"}],"vids":[],"fly":[],"txt":[["¿Qué es?","Identifica cuadros de fiebre repentina con meningitis, encefalitis, deterioro neurológico o convulsiones. El Minsa reportó casos asociados al virus Oropouche en los brotes de 2024 y 2025 en Darién y Panamá Este. También pueden causarlo otros arbovirus, dengue o meningoencefalitis."],["Síntomas y atención","Fiebre alta súbita, cefalea intensa, dolores musculares o articulares y fotofobia. Son signos de alarma la somnolencia, confusión, rigidez de cuello, debilidad y convulsiones: requieren evaluación médica urgente. Para Oropouche no hay antiviral ni vacuna; el manejo es de soporte."]]}];
+const $=s=>document.querySelector(s),dlg=$('#dlg'),bd=$('#body');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function openPdf(f){bd.innerHTML='<iframe src="'+f+'#view=FitH" title="Documento PDF"></iframe>';$('#dl').hidden=false;$('#dl').href=f;dlg.classList.add('on');}
+function openImg(s){bd.innerHTML='<img src="'+s+'" alt="">';$('#dl').hidden=true;dlg.classList.add('on');}
+function close(){dlg.classList.remove('on');bd.innerHTML='';}
+$('#x').onclick=close;dlg.onclick=e=>{if(e.target===dlg||e.target.tagName==='IMG')close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.addEventListener('click',e=>{const z=e.target.closest('.zoom');if(z)openImg(z.src);const p=e.target.closest('[data-pdf]');if(p)openPdf(p.dataset.pdf);});
+$('#grid').innerHTML=D.map(d=>`<button class="card" data-id="${d.id}"><h3>${esc(d.n)}</h3><p>${esc(d.desc)}</p><p><small>${esc(d.who)}</small></p></button>`).join('');
+$('#grid').onclick=e=>{const c=e.target.closest('.card');if(c)show(c.dataset.id,true)};
+const none=t=>`<p><span class="pend">${t}</span></p>`;
+function show(id,scroll){const d=D.find(x=>x.id===id);if(!d)return;
+const h=$('#det');h.hidden=false;
+h.innerHTML=`<h2>${esc(d.n)}</h2><p class="who">${esc(d.who)}</p><p>${esc(d.desc)}</p>
+<h3>Historia natural (Leavell y Clark)</h3>${d.hn.length?'<div class="hn">'+d.hn.map(s=>`<img class="zoom" src="${s}" alt="Historia natural de ${esc(d.n)}">`).join('')+'</div>':none('Imagen pendiente')}
+${d.txt.length?'<h3>Material educativo</h3><div class="tx">'+d.txt.map(t=>`<h4>${esc(t[0])}</h4><p>${esc(t[1])}</p>`).join('')+'</div>':''}
+<h3>Documentos</h3>${d.docs.length?'<div class="docs">'+d.docs.map(o=>`<div class="doc"><b>${esc(o.t)}<span>${esc(o.a)}, ${esc(o.y)}</span></b><span style="display:flex;gap:8px"><button class="btn" data-pdf="${o.f}">Leer aquí</button><a class="btn o" href="${o.f}" download>Descargar PDF</a></span></div>`).join('')+'</div>':none('Documentos pendientes')}
+<h3>Videos</h3>${d.vids.length?'<div class="vids">'+d.vids.map(v=>`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${v}?rel=0" title="Video" allow="encrypted-media;picture-in-picture" allowfullscreen></iframe>`).join('')+'</div>':none('Videos pendientes')}
+<h3>Flyers educativos</h3>${d.fly.length?'<div class="fly">'+d.fly.map(s=>`<img class="zoom" loading="lazy" src="${s}" alt="Flyer de ${esc(d.n)}">`).join('')+'</div>':none('Flyers pendientes')}`;
+history.replaceState(null,'','#'+id);if(scroll)h.scrollIntoView();}
+$('#refs').innerHTML=D.flatMap(d=>d.docs).sort((a,b)=>a.a.localeCompare(b.a)||a.t.localeCompare(b.t)).map(o=>`<p class="ref">${esc(o.a)}. (${esc(o.y)}). <i>${esc(o.t)}</i>. <a href="${o.u}">${esc(o.u)}</a></p>`).join('');
+if(D.some(d=>'#'+d.id===location.hash))show(location.hash.slice(1),true);
+</script></body></html>
